@@ -17,7 +17,7 @@ This course is part of the **first semester** of the **second year** of the **Ba
 
 ###
 
-[![Link to Course](https://sigarra.up.pt/fcup/pt/ucurr_geral.ficha_uc_view?pv_ocorrencia_id=546497) <br>
+[![Link to Course](https://img.shields.io/badge/Link%20to%20Course-blue?style=for-the-badge)](https://sigarra.up.pt/fcup/pt/ucurr_geral.ficha_uc_view?pv_ocorrencia_id=546497) <br>
 [![FCUP](https://img.shields.io/badge/FCUP-lightgrey?style=for-the-badge)](https://www.up.pt/fcup/pt/)
 [![ICBAS](https://img.shields.io/badge/ICBAS-lightgrey?style=for-the-badge)](https://www.up.pt/icbas/pt/)
 [![FFUP](https://img.shields.io/badge/FFUP-lightgrey?style=for-the-badge)](https://sigarra.up.pt/ffup/pt/web_page.Inicial)
@@ -25,4 +25,4 @@ This course is part of the **first semester** of the **second year** of the **Ba
 ###
 
 
-*Elementos de Inteligência Artificial e Ciência de Dados - FCUP - 2023/2024*
+*Base de Dados - FCUP - 2024/2025*
